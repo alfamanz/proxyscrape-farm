@@ -1,0 +1,5 @@
+2026/12/24-23:43:51.979 1dbc Recovering log #3
+2026/12/24-23:43:51.980 1dbc Level-0 table #5: started
+2026/12/24-23:43:51.982 1dbc Level-0 table #5: 5314 bytes OK
+2026/12/24-23:43:51.990 1dbc Delete type=0 #3
+2026/12/24-23:43:51.990 1dbc Delete type=3 #2

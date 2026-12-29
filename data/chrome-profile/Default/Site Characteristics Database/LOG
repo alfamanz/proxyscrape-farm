@@ -1,0 +1,13 @@
+2026/12/25-00:33:16.718 c70 Recovering log #12
+2026/12/25-00:33:16.719 c70 Level-0 table #14: started
+2026/12/25-00:33:16.743 c70 Level-0 table #14: 162 bytes OK
+2026/12/25-00:33:16.793 c70 Delete type=0 #12
+2026/12/25-00:33:16.793 c70 Delete type=3 #10
+2026/12/25-00:33:16.797 c70 Compacting 4@0 + 0@1 files
+2026/12/25-00:33:16.811 c70 Generated table #16@0: 2 keys, 191 bytes
+2026/12/25-00:33:16.811 c70 Compacted 4@0 + 0@1 files => 191 bytes
+2026/12/25-00:33:16.830 c70 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/25-00:33:16.832 c70 Delete type=2 #5
+2026/12/25-00:33:16.832 c70 Delete type=2 #8
+2026/12/25-00:33:16.832 c70 Delete type=2 #11
+2026/12/25-00:33:16.833 c70 Delete type=2 #14

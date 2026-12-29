@@ -1,0 +1,12 @@
+email,password,created_at,error
+"neatfalcon808@yurikomai.tech","Ps567e14ade42db84c!9","2026-12-24T22:15:15.923Z","page.goto: net::ERR_NAME_NOT_RESOLVED at https://dashboard.proxyscrape.com/v2/overview
+Call log:
+[2m  - navigating to 'https://dashboard.proxyscrape.com/v2/overview', waiting until 'domcontentloaded'[22m
+"
+"maxeagle743@yurikomai.tech","Psd1b102cd351c56db!9","2026-12-24T22:15:48.452Z","page.goto: net::ERR_NAME_NOT_RESOLVED at https://dashboard.proxyscrape.com/v2/sign-up
+Call log:
+[2m  - navigating to 'https://dashboard.proxyscrape.com/v2/sign-up', waiting until 'domcontentloaded'[22m
+"
+"neatspirit207@yurikomai.tech","Ps07105a5fd2b8d7d6!9","2026-12-25T02:34:58.946Z","tidak masuk halaman service premium"
+"zestybear872@yurikomai.tech","Ps1bc76418654d4cf6!9","2026-12-25T02:36:30.113Z","tidak masuk halaman service premium"
+"jollynebula59@yurikomai.tech","Ps364d059d3a5869ed!9","2026-12-25T02:41:06.107Z","tidak masuk halaman service premium: url=https://dashboard.proxyscrape.com/v2/login?url=https%3A%2F%2Fdashboard.proxyscrape.com%2Fv2%2Foverview text=Secure and Ethical Residential Proxies: Save Up to 25%. Get Automatic Discount 40,000 Datacenter proxies 99.9% uptime guarantee 120M+ Residential Proxies 24/7 human support Welcome back! Continue with email Or Continue with Gmail By using ProxyScrape, you agree to our Terms of Service and "

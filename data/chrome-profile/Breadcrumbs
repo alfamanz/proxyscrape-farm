@@ -1,0 +1,56 @@
+0:00:22 Memory Pressure: Critical
+0:00:24 Tab2 StartNav23 #renderer-script #auto_subframe
+0:00:24 Tab2 FinishNav23
+0:00:24 Tab2 PageLoad
+0:00:26 Tab2 StartNav24 #renderer-script #auto_subframe
+0:00:26 Tab2 FinishNav24
+0:00:26 Tab2 PageLoad
+0:00:27 Memory Pressure: Critical
+0:00:27 Tab2 StartNav25 #renderer-script #auto_subframe
+0:00:27 Tab2 FinishNav25
+0:00:27 Tab2 PageLoad
+0:00:29 Tab2 StartNav26 #renderer-script #auto_subframe
+0:00:29 Tab2 FinishNav26
+0:00:29 Tab2 PageLoad
+0:00:30 Tab2 StartNav27 #renderer-script #auto_subframe
+0:00:30 Tab2 FinishNav27
+0:00:30 Tab2 PageLoad
+0:00:31 Tab2 StartNav28 #renderer-script #auto_subframe
+0:00:31 Tab2 FinishNav28
+0:00:31 Tab2 PageLoad
+0:00:32 Memory Pressure: Critical
+0:00:32 Tab2 StartNav29 #renderer-script #auto_subframe
+0:00:32 Tab2 FinishNav29
+0:00:32 Tab2 PageLoad
+0:00:35 Tab2 StartNav30 #renderer-user #auto_subframe
+0:00:35 Tab2 StartNav31 #renderer-script #auto_subframe
+0:00:35 Tab2 FinishNav31
+0:00:35 Tab2 PageLoad
+0:00:35 Tab2 FinishNav30
+0:00:35 Tab2 PageLoad #failure
+0:00:37 Memory Pressure: Critical
+0:00:42 Memory Pressure: Critical
+0:00:47 Memory Pressure: Critical
+0:00:48 Browser1 Close Tab2 at 1
+0:00:50 Memory Pressure: Moderate
+0:01:00 Memory Pressure: Moderate
+0:01:10 Memory Pressure: Moderate
+0:01:20 Memory Pressure: Moderate
+0:01:30 Memory Pressure: Moderate
+0:01:40 Memory Pressure: Moderate
+0:01:50 Memory Pressure: Moderate
+0:02:00 Memory Pressure: Moderate
+0:02:10 Memory Pressure: Moderate
+0:02:20 Memory Pressure: Moderate
+0:02:30 Memory Pressure: Moderate
+0:02:40 Memory Pressure: Moderate
+0:02:50 Memory Pressure: Moderate
+0:03:00 Memory Pressure: Moderate
+0:03:10 Memory Pressure: Moderate
+0:03:20 Memory Pressure: Moderate
+0:03:30 Memory Pressure: Moderate
+0:03:40 Memory Pressure: Moderate
+0:03:48 Tab1 RenderProcessGone
+0:03:48 Browser1 Close Tab1 at 0
+0:03:48 Widget Closed: BrowserWidget
+0:03:49 Shutdown
