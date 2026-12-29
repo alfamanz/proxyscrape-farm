@@ -1,0 +1,20 @@
+# secrets / live account data — never pushed
+accounts.csv
+failed.csv
+capture-signup.json
+.env
+*.log
+
+# harvested proxies and browser state
+proxies/
+data/
+profiles/
+
+# solver-cf is its own repo (github.com/alfamanz/solver-cf)
+solver-cf/
+
+# dependency / venv noise
+node_modules/
+.venv/
+__pycache__/
+*.pyc
